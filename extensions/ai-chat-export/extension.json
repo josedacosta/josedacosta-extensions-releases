@@ -2,10 +2,10 @@
   "slug": "ai-chat-export",
   "name": "AI Chat Export by José DA COSTA",
   "tagline": "Export AI conversations to Markdown with all links preserved.",
-  "description": "AI Chat Export turns your ChatGPT, Gemini, Claude, Perplexity, Grok, Mistral, Kimi, Z.ai, and Google AI Mode conversations into clean Markdown files. It reads the conversation straight from the page, so links, citations, code blocks, tables, and research panels survive the export instead of being lost. Copy to clipboard, download a file, or split each exchange into its own file - all processed locally in your browser.",
+  "description": "AI Chat Export turns your ChatGPT, Gemini, Claude, Perplexity, Grok, Mistral, Kimi, Z.ai, and Google Search AI Mode conversations into clean Markdown files. It reads the conversation straight from the page, so links, citations, code blocks, tables, and research panels survive the export instead of being lost. Copy to clipboard, download a file, or split each exchange into its own file - all processed locally in your browser.",
   "problem": "Copy-paste and the built-in export buttons quietly drop the parts you actually want to keep. JavaScript-rendered links and citation URLs disappear, Deep Research panels cannot be selected, and headers, code blocks, and tables collapse into flat text. You end up rebuilding the conversation by hand, or saving something you cannot trust as a record.",
   "highlights": [
-    "Works with ChatGPT, Gemini, Claude, Perplexity, Grok, Mistral, Kimi, Z.ai, and Google AI Mode",
+    "Works with ChatGPT, Gemini, Claude, Perplexity, Grok, Mistral, Kimi, Z.ai, and Google Search AI Mode",
     "Keeps links and citation URLs that copy-paste strips out",
     "Exports Deep Research sources, code blocks, tables, and charts",
     "Citations as inline links or numbered footnotes, duplicates removed",
@@ -46,7 +46,11 @@
     },
     {
       "title": "Artifacts exported with the conversation",
-      "description": "Claude artifacts — including the interactive pages published from Cowork sessions — are saved as standalone source files next to the Markdown, with the same base name."
+      "description": "Claude artifacts — including the interactive pages published from Cowork sessions — and the interactive diagrams and apps embedded in Gemini responses are saved as standalone HTML or source files next to the Markdown, with the same base name. Gemini artifacts can be turned off in the settings."
+    },
+    {
+      "title": "ChatGPT attachments and full-size images",
+      "description": "Markdown downloads include linked files, generated images, galleries, and externally hosted images by default. Use the ChatGPT settings to exclude any file extension. Images generated in Gemini and Grok are saved next to the export too, and Gemini images can be turned off in the settings."
     },
     {
       "title": "Nine supported assistants",
@@ -70,7 +74,7 @@
       "It only runs on the AI chat sites it supports, and stays inactive everywhere else.",
       "Exports go straight to your clipboard or your Downloads folder — nowhere else.",
       "Only your own settings are stored, in your browser. No conversation is ever kept.",
-      "The only outbound request is an anonymous HTTP version check against a public URL, there to tell you an update exists — which you install yourself.",
+      "The update check uses a public URL. When you download a ChatGPT conversation with images, your browser can also contact the sites that host those images.",
       "Errors are recorded locally, without any conversation content, and you alone decide whether to share them."
     ],
     "sourceNote": "We chose to keep the source code private rather than open. Reading a conversation faithfully on each of these sites took hundreds of hours of work, and publishing it would mean handing over the extraction techniques we developed — which others could take and turn to ill intent. That is why we do not share our source code."
@@ -79,10 +83,10 @@
   "i18n": {
     "fr": {
       "tagline": "Exportez vos conversations IA en Markdown, tous les liens conservés.",
-      "description": "AI Chat Export transforme vos conversations ChatGPT, Gemini, Claude, Perplexity, Grok, Mistral, Kimi, Z.ai et Mode IA de Google en fichiers Markdown propres. L'extension lit la conversation directement sur la page : les liens, citations, blocs de code, tableaux et panneaux de recherche sont conservés au lieu d'être perdus. Copiez dans le presse-papiers, téléchargez un fichier ou séparez chaque échange dans son propre fichier - tout est traité localement dans votre navigateur.",
+      "description": "AI Chat Export transforme vos conversations ChatGPT, Gemini, Claude, Perplexity, Grok, Mistral, Kimi, Z.ai et Mode IA de la recherche Google en fichiers Markdown propres. L'extension lit la conversation directement sur la page : les liens, citations, blocs de code, tableaux et panneaux de recherche sont conservés au lieu d'être perdus. Copiez dans le presse-papiers, téléchargez un fichier ou séparez chaque échange dans son propre fichier - tout est traité localement dans votre navigateur.",
       "problem": "Le copier-coller et les boutons d'export intégrés laissent tomber, sans prévenir, ce que vous vouliez garder. Les liens générés en JavaScript et les URL des citations disparaissent, les panneaux de recherche approfondie ne peuvent pas être sélectionnés, et les titres, blocs de code et tableaux deviennent du texte plat. Vous finissez par reconstruire la conversation à la main, ou par sauvegarder une trace peu fiable.",
       "highlights": [
-        "Compatible avec ChatGPT, Gemini, Claude, Perplexity, Grok, Mistral, Kimi, Z.ai et le Mode IA de Google",
+        "Compatible avec ChatGPT, Gemini, Claude, Perplexity, Grok, Mistral, Kimi, Z.ai et le Mode IA de la recherche Google",
         "Conserve les liens et URL de citations que le copier-coller supprime",
         "Exporte les sources de recherche, blocs de code, tableaux et graphiques",
         "Citations en liens inline ou notes numérotées, sans doublons",
@@ -105,7 +109,11 @@
         },
         {
           "title": "Les artefacts exportés avec la conversation",
-          "description": "Les artefacts Claude — y compris les pages interactives publiées depuis une session Cowork — sont enregistrés en fichiers source autonomes à côté du Markdown, avec le même nom de base."
+          "description": "Les artefacts Claude — y compris les pages interactives publiées depuis une session Cowork — et les schémas et applications interactifs intégrés aux réponses Gemini sont enregistrés en fichiers HTML ou source autonomes à côté du Markdown, avec le même nom de base. Les artefacts Gemini se désactivent dans les paramètres."
+        },
+        {
+          "title": "Pièces jointes et images ChatGPT en pleine taille",
+          "description": "Par défaut, les téléchargements Markdown incluent les fichiers liés, les images générées, les galeries et les images externes. Les paramètres ChatGPT permettent d’exclure les extensions de fichier de votre choix. Les images générées dans Gemini et Grok sont aussi enregistrées à côté de l’export ; celles de Gemini peuvent être désactivées dans les paramètres."
         },
         {
           "title": "Neuf assistants pris en charge",
@@ -129,7 +137,7 @@
           "Elle ne s'active que sur les sites d'IA pris en charge, et reste inerte partout ailleurs.",
           "Vos exports partent directement dans votre presse-papiers ou votre dossier Téléchargements — nulle part ailleurs.",
           "Seuls vos réglages sont enregistrés, dans votre navigateur. Aucune conversation n'est conservée.",
-          "La seule requête émise vers l'extérieur est une requête HTTP anonyme de vérification du numéro de version, sur une URL publique, destinée à vous avertir qu'une mise à jour existe — à installer manuellement.",
+          "La vérification des mises à jour utilise une URL publique. Lorsque vous téléchargez une conversation ChatGPT avec ses images, votre navigateur peut aussi contacter les sites qui les hébergent.",
           "Les erreurs sont notées localement, sans aucun contenu de conversation, et vous seul décidez de les partager."
         ],
         "sourceNote": "Nous avons choisi de garder le code source privé plutôt qu'open source. Lire fidèlement une conversation sur chacun de ces sites a demandé des centaines d'heures de travail, et le publier reviendrait à livrer les techniques d'extraction que nous avons mises au point — que d'autres pourraient reprendre et détourner à des fins malveillantes. C'est pour cette raison que nous ne partageons pas notre code source."
@@ -137,10 +145,10 @@
     },
     "pt": {
       "tagline": "Exporte conversas de IA para Markdown com todos os links preservados.",
-      "description": "O AI Chat Export converte as suas conversas no ChatGPT, Gemini, Claude, Perplexity, Grok, Mistral, Kimi, Z.ai e Modo IA do Google em ficheiros Markdown limpos. A extensão lê a conversa diretamente da página, por isso os links, citações, blocos de código, tabelas e painéis de pesquisa sobrevivem à exportação em vez de se perderem. Copie para a área de transferência, transfira um ficheiro ou separe cada troca no seu próprio ficheiro - tudo processado localmente no seu navegador.",
+      "description": "O AI Chat Export converte as suas conversas no ChatGPT, Gemini, Claude, Perplexity, Grok, Mistral, Kimi, Z.ai e Modo IA da Pesquisa Google em ficheiros Markdown limpos. A extensão lê a conversa diretamente da página, por isso os links, citações, blocos de código, tabelas e painéis de pesquisa sobrevivem à exportação em vez de se perderem. Copie para a área de transferência, transfira um ficheiro ou separe cada troca no seu próprio ficheiro - tudo processado localmente no seu navegador.",
       "problem": "O copiar-colar e os botões de exportação integrados deixam cair, sem aviso, aquilo que queria guardar. Os links gerados em JavaScript e os URL das citações desaparecem, os painéis de pesquisa aprofundada não podem ser selecionados, e os títulos, blocos de código e tabelas viram texto simples. Acaba por reconstruir a conversa à mão, ou por guardar um registo em que não pode confiar.",
       "highlights": [
-        "Funciona com ChatGPT, Gemini, Claude, Perplexity, Grok, Mistral, Kimi, Z.ai e o Modo IA do Google",
+        "Funciona com ChatGPT, Gemini, Claude, Perplexity, Grok, Mistral, Kimi, Z.ai e o Modo IA da Pesquisa Google",
         "Mantém os links e URL de citações que o copiar-colar remove",
         "Exporta fontes de pesquisa, blocos de código, tabelas e gráficos",
         "Citações como links inline ou notas numeradas, sem duplicados",
@@ -163,7 +171,11 @@
         },
         {
           "title": "Artefactos exportados com a conversa",
-          "description": "Os artefactos do Claude — incluindo as páginas interativas publicadas a partir de sessões Cowork — são guardados como ficheiros de código autónomos ao lado do Markdown, com o mesmo nome base."
+          "description": "Os artefactos do Claude — incluindo as páginas interativas publicadas a partir de sessões Cowork — e os diagramas e aplicações interativos incorporados nas respostas do Gemini são guardados como ficheiros HTML ou de código autónomos ao lado do Markdown, com o mesmo nome base. Os artefactos do Gemini podem ser desativados nas definições."
+        },
+        {
+          "title": "Anexos e imagens do ChatGPT em tamanho original",
+          "description": "Por predefinição, as transferências Markdown incluem os ficheiros ligados, as imagens geradas, as galerias e as imagens externas. Pode excluir extensões de ficheiro nas definições do ChatGPT. As imagens geradas no Gemini e no Grok também são guardadas junto à exportação, e as do Gemini podem ser desativadas nas definições."
         },
         {
           "title": "Nove assistentes suportados",
@@ -187,7 +199,7 @@
           "Só funciona nos sites de IA suportados, e fica inativa em todos os outros.",
           "As exportações vão diretamente para a área de transferência ou para a pasta Transferências — e para mais lado nenhum.",
           "Apenas as suas definições são guardadas, no seu navegador. Nenhuma conversa é conservada.",
-          "O único pedido enviado para o exterior é um pedido HTTP anónimo de verificação do número da versão, numa URL pública, destinado a avisá-lo de que existe uma atualização — a instalar manualmente.",
+          "A verificação de atualizações utiliza um URL público. Ao transferir uma conversa do ChatGPT com imagens, o seu navegador também pode contactar os sites que alojam essas imagens.",
           "Os erros são registados localmente, sem qualquer conteúdo de conversa, e só você decide se os partilha."
         ],
         "sourceNote": "Escolhemos manter o código-fonte privado em vez de aberto. Ler fielmente uma conversa em cada um destes sites exigiu centenas de horas de trabalho, e publicá-lo seria entregar as técnicas de extração que desenvolvemos — que outros poderiam aproveitar e desviar para fins maliciosos. É por isso que não partilhamos o nosso código-fonte."
@@ -195,5 +207,5 @@
     }
   },
   "homepage": "https://extensions.josedacosta.net/en/extension/ai-chat-export",
-  "latestVersion": "1.36.4"
+  "latestVersion": "2.0.0"
 }
