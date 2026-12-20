@@ -2,14 +2,14 @@
 
 History Filter processes selected browser data on your device so you can keep chosen pages and related traces out of your browser history. The developer does not receive your browsing data.
 
-| Data                                   | Why it is read                                                     | Where it goes                                                |
-| -------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------ |
-| Address and title of visited pages     | To find the pages you asked to remove                              | Nowhere: checked in memory, never stored by the extension    |
-| Your presets, rules and settings       | To apply them                                                      | Stored on this device (`storage.local`), never synced        |
-| Number of removed pages                | To show it in the popup                                            | Stored on this device, until you reset it                    |
-| Addresses of closed tabs and downloads | To remove the ones you filter                                      | Nowhere: checked in memory                                   |
-| Filtered sites open in a tab           | To erase their cookies once the tab is closed, if you asked for it | A private file on this device, deleted right after           |
-| The file you export                    | To move your presets and rules                                     | Where you save it. It names what you filter, so keep it safe |
+| Data                                   | Why it is read                                                     | Where it goes                                                                              |
+| -------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| Address and title of visited pages     | To find the pages you asked to remove                              | Nowhere: checked in memory, never stored by the extension                                  |
+| Your presets, rules and settings       | To apply them                                                      | Stored on this device (`storage.local`), never synced                                      |
+| Number of removed pages                | To show it in the popup                                            | Stored on this device, until you reset it                                                  |
+| Addresses of closed tabs and downloads | To remove the ones you filter                                      | Nowhere: checked in memory                                                                 |
+| Filtered sites open in a tab           | To erase their cookies once the tab is closed, if you asked for it | A private file on this device, cleared after cleanup or when site-data cleanup is disabled |
+| The file you export                    | To move your presets and rules                                     | Where you save it. It names what you filter, so keep it safe                               |
 
 ## Permissions
 

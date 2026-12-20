@@ -110,7 +110,30 @@
     ],
     "sourceNote": "The source code is private by choice. The published builds are minified but never obfuscated, so anyone can inspect what they do and check that the only network address is the version check."
   },
+  "screenshots": [
+    {
+      "file": "screenshots/en/01-popup.webp",
+      "caption": "The popup says why the current page is kept or removed."
+    },
+    {
+      "file": "screenshots/en/02-presets.webp",
+      "caption": "Turn on one preset, or a whole category."
+    },
+    {
+      "file": "screenshots/en/03-rules.webp",
+      "caption": "Write your own rules and exceptions."
+    },
+    {
+      "file": "screenshots/en/04-cleanup.webp",
+      "caption": "See the pages found before you delete them."
+    },
+    {
+      "file": "screenshots/en/05-other-traces.webp",
+      "caption": "Choose the other traces to erase."
+    }
+  ],
   "icon": "icon.png",
+  "privacyPolicy": "PRIVACY.md",
   "i18n": {
     "fr": {
       "tagline": "Gardez les sites de votre choix hors de votre historique.",
@@ -201,7 +224,29 @@
           "Effacer les cookies et les téléchargements demande deux permissions de plus. Elles ne sont demandées que si vous activez l'interrupteur concerné, et rendues quand vous le désactivez."
         ],
         "sourceNote": "Le code source est privé par choix. Les versions publiées sont minifiées mais jamais obfusquées : chacun peut examiner ce qu'elles font et vérifier que la seule adresse réseau est celle de la vérification de version."
-      }
+      },
+      "screenshots": [
+        {
+          "file": "screenshots/fr/01-popup.webp",
+          "caption": "La popup dit pourquoi la page affichée est gardée ou écartée."
+        },
+        {
+          "file": "screenshots/fr/02-presets.webp",
+          "caption": "Activez un preset, ou une catégorie entière."
+        },
+        {
+          "file": "screenshots/fr/03-rules.webp",
+          "caption": "Écrivez vos propres règles et exceptions."
+        },
+        {
+          "file": "screenshots/fr/04-cleanup.webp",
+          "caption": "Voyez les pages trouvées avant de les supprimer."
+        },
+        {
+          "file": "screenshots/fr/05-other-traces.webp",
+          "caption": "Choisissez les autres traces à effacer."
+        }
+      ]
     },
     "pt": {
       "tagline": "Mantenha os sites que escolher fora do seu histórico.",
@@ -292,9 +337,31 @@
           "Apagar cookies e transferências exige duas permissões adicionais. Só são pedidas se ativar o interruptor correspondente, e devolvidas quando o desativa."
         ],
         "sourceNote": "O código-fonte é privado por opção. As versões publicadas são minificadas mas nunca ofuscadas: qualquer pessoa pode examinar o que fazem e confirmar que o único endereço de rede é o da verificação de versão."
-      }
+      },
+      "screenshots": [
+        {
+          "file": "screenshots/pt/01-popup.webp",
+          "caption": "A janela da extensão diz porque a página atual é mantida ou removida."
+        },
+        {
+          "file": "screenshots/pt/02-presets.webp",
+          "caption": "Ative um filtro pronto ou uma categoria inteira."
+        },
+        {
+          "file": "screenshots/pt/03-rules.webp",
+          "caption": "Escreva as suas próprias regras e exceções."
+        },
+        {
+          "file": "screenshots/pt/04-cleanup.webp",
+          "caption": "Veja as páginas encontradas antes de as eliminar."
+        },
+        {
+          "file": "screenshots/pt/05-other-traces.webp",
+          "caption": "Escolha os outros vestígios a apagar."
+        }
+      ]
     }
   },
   "homepage": "https://extensions.josedacosta.net/en/extension/history-filter",
-  "latestVersion": "0.1.0"
+  "latestVersion": "0.1.1"
 }
