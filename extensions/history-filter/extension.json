@@ -1,0 +1,228 @@
+{
+  "slug": "history-filter",
+  "name": "History Filter by José DA COSTA",
+  "tagline": "Keep the sites you choose out of your browsing history.",
+  "description": "History Filter removes the pages you choose from your browsing history the moment they are recorded, and cleans up the traces already there. Turn on ready-made presets for common situations, or write your own rules by site, address, word, page title or regular expression. Everything is decided inside your browser, and your list never leaves it.",
+  "problem": "A browser remembers every page, and shows it again at the worst moment: an address suggested while you share your screen, a present spotted on the family computer, a medical search in front of a colleague. Private windows help only when you remember to open one, and clearing the whole history also throws away the pages you wanted to keep. History Filter removes only what you chose, every time, without you having to think about it.",
+  "highlights": [
+    "Matching pages are removed as soon as the browser records them",
+    "35 ready-made presets, from adult content to gifts, health and banking",
+    "Rules by site, address, word, page title or regular expression",
+    "Exceptions that always win, and a mode that leaves no trace at all",
+    "Clean the existing history, with a preview before anything is deleted",
+    "No account and no tracking: your list stays on your device"
+  ],
+  "category": "privacy",
+  "storeStatus": "self-hosted",
+  "sourcePrivate": true,
+  "browsers": [
+    "chrome",
+    "firefox",
+    "edge",
+    "brave",
+    "opera"
+  ],
+  "permissions": [
+    "history",
+    "storage",
+    "tabs",
+    "alarms",
+    "notifications"
+  ],
+  "features": [
+    {
+      "title": "Live filtering",
+      "description": "Each page you visit is checked as it is recorded, and removed at once when it matches your configuration."
+    },
+    {
+      "title": "Ready-made presets",
+      "description": "35 presets in six groups cover the usual situations: intimate life, health, personal matters, money, leisure and everyday browsing."
+    },
+    {
+      "title": "Your own rules",
+      "description": "Six kinds of rules: a site with its subdomains, an address with wildcards, a piece of text, a whole word, a page title or a regular expression."
+    },
+    {
+      "title": "Presets you can edit",
+      "description": "Copy a preset into your own rules, then change, pause or delete each line."
+    },
+    {
+      "title": "Exceptions",
+      "description": "An \"Always record\" rule wins over every preset and every other rule."
+    },
+    {
+      "title": "Leave no trace at all",
+      "description": "One switch removes every page you visit, except your exceptions."
+    },
+    {
+      "title": "Clean the existing history",
+      "description": "Apply your configuration to the last hour, day, week, month or the whole history. You see the matching pages before deleting them."
+    },
+    {
+      "title": "Clean when the browser starts",
+      "description": "Optionally removes matching pages that arrived from your other devices."
+    },
+    {
+      "title": "One click for the current site",
+      "description": "The toolbar popup stops or resumes recording the site you are on, and pauses the whole filter."
+    },
+    {
+      "title": "Update notifications",
+      "description": "Tells you when a new build is published so you can download and install it."
+    }
+  ],
+  "security": {
+    "summary": "History Filter reads your browsing history for one purpose: finding the pages you asked to remove. Nothing it reads leaves your browser.",
+    "points": [
+      "Your history, your rules and your presets are never sent to us or to anyone else.",
+      "Your configuration is stored on this device only, and is never copied to your browser account.",
+      "No account, no analytics, no identifier: we cannot know who uses the extension, or how.",
+      "It does not run inside the pages you visit and cannot read what they contain, only their address and title.",
+      "The only outbound request is an anonymous version check against a public file, at most once a day. You can switch it off, and the extension is then fully offline.",
+      "Deleting is final: a removed page cannot be recovered, which is why a cleanup shows its result first.",
+      "Only the browsing history is filtered. Cookies, cache, downloads, recently closed tabs, and what your Google account or your network keeps are not affected."
+    ],
+    "sourceNote": "The source code is private by choice. The published builds are minified but never obfuscated, so anyone can inspect what they do and check that the only network address is the version check."
+  },
+  "icon": "icon.png",
+  "i18n": {
+    "fr": {
+      "tagline": "Gardez les sites de votre choix hors de votre historique.",
+      "description": "History Filter retire de votre historique les pages de votre choix dès qu'elles y sont enregistrées, et nettoie les traces déjà présentes. Activez des presets prêts à l'emploi pour les situations courantes, ou écrivez vos propres règles par site, adresse, mot, titre de page ou expression régulière. Tout se décide dans votre navigateur, et votre liste n'en sort jamais.",
+      "problem": "Un navigateur retient chaque page et la ressort au pire moment : une adresse suggérée pendant un partage d'écran, un cadeau repéré sur l'ordinateur familial, une recherche médicale devant un collègue. La navigation privée n'aide que si l'on pense à l'ouvrir, et vider tout l'historique efface aussi les pages que l'on voulait garder. History Filter ne retire que ce que vous avez choisi, à chaque fois, sans que vous ayez à y penser.",
+      "highlights": [
+        "Les pages concernées sont retirées dès que le navigateur les enregistre",
+        "35 presets prêts à l'emploi : contenu adulte, cadeaux, santé, banque, etc.",
+        "Des règles par site, adresse, mot, titre de page ou expression régulière",
+        "Des exceptions toujours prioritaires, et un mode qui ne laisse aucune trace",
+        "Nettoyage de l'historique existant, avec aperçu avant toute suppression",
+        "Sans compte ni traçage : votre liste reste sur votre appareil"
+      ],
+      "features": [
+        {
+          "title": "Filtrage en direct",
+          "description": "Chaque page visitée est vérifiée dès son enregistrement, et retirée aussitôt si elle correspond à votre configuration."
+        },
+        {
+          "title": "Presets prêts à l'emploi",
+          "description": "35 presets en six groupes couvrent les situations courantes : vie intime, santé, vie personnelle, argent, loisirs et navigation courante."
+        },
+        {
+          "title": "Vos propres règles",
+          "description": "Six types de règles : un site et ses sous-domaines, une adresse avec jokers, un texte, un mot entier, un titre de page ou une expression régulière."
+        },
+        {
+          "title": "Des presets modifiables",
+          "description": "Copiez un preset dans vos règles, puis modifiez, suspendez ou supprimez chaque ligne."
+        },
+        {
+          "title": "Exceptions",
+          "description": "Une règle « Toujours enregistrer » l'emporte sur tous les presets et toutes les autres règles."
+        },
+        {
+          "title": "Ne laisser aucune trace",
+          "description": "Un seul interrupteur retire chaque page visitée, sauf vos exceptions."
+        },
+        {
+          "title": "Nettoyer l'historique existant",
+          "description": "Appliquez votre configuration à la dernière heure, au dernier jour, à la semaine, au mois ou à tout l'historique. Vous voyez les pages concernées avant de les supprimer."
+        },
+        {
+          "title": "Nettoyer au démarrage du navigateur",
+          "description": "Retire, en option, les pages concernées arrivées depuis vos autres appareils."
+        },
+        {
+          "title": "Un clic pour le site en cours",
+          "description": "La popup arrête ou reprend l'enregistrement du site affiché, et met tout le filtre en pause."
+        },
+        {
+          "title": "Notifications de mise à jour",
+          "description": "Vous prévient quand une nouvelle version est publiée pour la télécharger et l'installer."
+        }
+      ],
+      "security": {
+        "summary": "History Filter lit votre historique dans un seul but : trouver les pages que vous avez demandé de retirer. Rien de ce qu'il lit ne quitte votre navigateur.",
+        "points": [
+          "Votre historique, vos règles et vos presets ne sont jamais envoyés, ni à nous ni à personne.",
+          "Votre configuration est stockée uniquement sur cet appareil, et n'est jamais copiée vers votre compte de navigateur.",
+          "Aucun compte, aucune analytique, aucun identifiant : nous ne pouvons pas savoir qui utilise l'extension, ni comment.",
+          "Elle ne s'exécute pas dans les pages que vous visitez et ne peut pas lire leur contenu, seulement leur adresse et leur titre.",
+          "La seule requête vers l'extérieur est une vérification anonyme du numéro de version dans un fichier public, au plus une fois par jour. Vous pouvez la désactiver : l'extension est alors entièrement hors ligne.",
+          "Une suppression est définitive : une page retirée ne peut pas être récupérée, c'est pourquoi un nettoyage montre d'abord son résultat.",
+          "Seul l'historique de navigation est filtré. Les cookies, le cache, les téléchargements, les onglets récemment fermés et ce que conserve votre compte Google ou votre réseau ne sont pas concernés."
+        ],
+        "sourceNote": "Le code source est privé par choix. Les versions publiées sont minifiées mais jamais obfusquées : chacun peut examiner ce qu'elles font et vérifier que la seule adresse réseau est celle de la vérification de version."
+      }
+    },
+    "pt": {
+      "tagline": "Mantenha os sites que escolher fora do seu histórico.",
+      "description": "O History Filter retira do seu histórico as páginas que escolher assim que são registadas, e limpa os vestígios já existentes. Ative predefinições prontas para as situações mais comuns, ou escreva as suas próprias regras por site, endereço, palavra, título da página ou expressão regular. Tudo é decidido dentro do seu navegador, e a sua lista nunca sai dele.",
+      "problem": "Um navegador memoriza cada página e volta a mostrá-la no pior momento: um endereço sugerido durante a partilha de ecrã, um presente descoberto no computador da família, uma pesquisa médica à frente de um colega. A navegação privada só ajuda quando se lembra de a abrir, e limpar todo o histórico apaga também as páginas que queria guardar. O History Filter retira apenas o que escolheu, sempre, sem que tenha de pensar nisso.",
+      "highlights": [
+        "As páginas correspondentes são retiradas assim que o navegador as regista",
+        "35 predefinições prontas: conteúdo adulto, presentes, saúde, banca, etc.",
+        "Regras por site, endereço, palavra, título da página ou expressão regular",
+        "Exceções que prevalecem sempre, e um modo que não deixa qualquer vestígio",
+        "Limpeza do histórico existente, com pré-visualização antes de eliminar",
+        "Sem conta nem rastreamento: a sua lista fica no seu dispositivo"
+      ],
+      "features": [
+        {
+          "title": "Filtragem em direto",
+          "description": "Cada página visitada é verificada ao ser registada, e retirada de imediato quando corresponde à sua configuração."
+        },
+        {
+          "title": "Predefinições prontas a usar",
+          "description": "35 predefinições em seis grupos cobrem as situações habituais: vida íntima, saúde, assuntos pessoais, dinheiro, lazer e navegação do dia a dia."
+        },
+        {
+          "title": "As suas próprias regras",
+          "description": "Seis tipos de regras: um site e os seus subdomínios, um endereço com caracteres universais, um texto, uma palavra inteira, um título de página ou uma expressão regular."
+        },
+        {
+          "title": "Predefinições editáveis",
+          "description": "Copie uma predefinição para as suas regras e depois altere, suspenda ou elimine cada linha."
+        },
+        {
+          "title": "Exceções",
+          "description": "Uma regra « Registar sempre » prevalece sobre todas as predefinições e todas as outras regras."
+        },
+        {
+          "title": "Não deixar qualquer vestígio",
+          "description": "Um único interruptor retira todas as páginas visitadas, exceto as suas exceções."
+        },
+        {
+          "title": "Limpar o histórico existente",
+          "description": "Aplique a sua configuração à última hora, dia, semana, mês ou a todo o histórico. Vê as páginas correspondentes antes de as eliminar."
+        },
+        {
+          "title": "Limpar ao iniciar o navegador",
+          "description": "Retira, opcionalmente, as páginas correspondentes vindas dos seus outros dispositivos."
+        },
+        {
+          "title": "Um clique para o site atual",
+          "description": "O painel da barra de ferramentas para ou retoma o registo do site em que está, e coloca todo o filtro em pausa."
+        },
+        {
+          "title": "Notificações de atualização",
+          "description": "Avisa-o quando uma nova versão é publicada para a transferir e instalar."
+        }
+      ],
+      "security": {
+        "summary": "O History Filter lê o seu histórico com um único objetivo: encontrar as páginas que pediu para retirar. Nada do que lê sai do seu navegador.",
+        "points": [
+          "O seu histórico, as suas regras e as suas predefinições nunca são enviados, nem para nós nem para ninguém.",
+          "A sua configuração é guardada apenas neste dispositivo, e nunca é copiada para a sua conta do navegador.",
+          "Sem conta, sem análises, sem identificador: não podemos saber quem usa a extensão, nem como.",
+          "Não é executada dentro das páginas que visita e não pode ler o conteúdo delas, apenas o endereço e o título.",
+          "O único pedido para o exterior é uma verificação anónima do número de versão num ficheiro público, no máximo uma vez por dia. Pode desativá-la, e a extensão fica totalmente offline.",
+          "Eliminar é definitivo: uma página retirada não pode ser recuperada, e por isso uma limpeza mostra primeiro o resultado.",
+          "Só o histórico de navegação é filtrado. Os cookies, a cache, as transferências, os separadores fechados recentemente e o que a sua conta Google ou a sua rede guardam não são afetados."
+        ],
+        "sourceNote": "O código-fonte é privado por opção. As versões publicadas são minificadas mas nunca ofuscadas: qualquer pessoa pode examinar o que fazem e confirmar que o único endereço de rede é o da verificação de versão."
+      }
+    }
+  },
+  "homepage": "https://extensions.josedacosta.net/en/extension/history-filter",
+  "latestVersion": null
+}
