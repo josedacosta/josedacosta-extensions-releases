@@ -51,8 +51,8 @@
       "description": "Search a preset by name, site or word, or copy it into your own rules to change, pause or delete each line."
     },
     {
-      "title": "Ten languages",
-      "description": "The interface speaks English, French, Spanish, Portuguese, German, Italian, Russian, Japanese, Korean, and Simplified Chinese. Presets look for words in the languages you choose."
+      "title": "Six languages",
+      "description": "The interface speaks English, French, Spanish, Portuguese, German, and Italian. Presets look for words in the languages you choose."
     },
     {
       "title": "Exceptions",
@@ -166,8 +166,8 @@
           "description": "Cherchez un preset par nom, par site ou par mot, ou copiez-le dans vos règles pour modifier, suspendre ou supprimer chaque ligne."
         },
         {
-          "title": "Dix langues",
-          "description": "L'interface parle anglais, français, espagnol, portugais, allemand, italien, russe, japonais, coréen et chinois simplifié. Les presets cherchent les mots dans les langues que vous choisissez."
+          "title": "Six langues",
+          "description": "L'interface parle anglais, français, espagnol, portugais, allemand et italien. Les presets cherchent les mots dans les langues que vous choisissez."
         },
         {
           "title": "Exceptions",
@@ -279,8 +279,8 @@
           "description": "Procure uma predefinição por nome, site ou palavra, ou copie-a para as suas regras para alterar, suspender ou eliminar cada linha."
         },
         {
-          "title": "Dez idiomas",
-          "description": "A interface fala inglês, francês, espanhol, português, alemão, italiano, russo, japonês, coreano e chinês simplificado. As predefinições procuram palavras nos idiomas que escolher."
+          "title": "Seis idiomas",
+          "description": "A interface fala inglês, francês, espanhol, português, alemão e italiano. As predefinições procuram palavras nos idiomas que escolher."
         },
         {
           "title": "Exceções",
@@ -363,5 +363,5 @@
     }
   },
   "homepage": "https://extensions.josedacosta.net/en/extension/history-filter",
-  "latestVersion": "0.1.1"
+  "latestVersion": "0.1.2"
 }
