@@ -6,10 +6,11 @@
   "problem": "A browser remembers every page, and shows it again at the worst moment: an address suggested while you share your screen, a present spotted on the family computer, a medical search in front of a colleague. Private windows help only when you remember to open one, and clearing the whole history also throws away the pages you wanted to keep. History Filter removes only what you chose, every time, without you having to think about it.",
   "highlights": [
     "Matching pages are removed as soon as the browser records them",
-    "35 ready-made presets, from adult content to gifts, health and banking",
+    "55 ready-made presets, from adult content to gifts, health and banking",
     "Rules by site, address, word, page title or regular expression",
     "Exceptions that always win, and a mode that leaves no trace at all",
-    "Clean the existing history, with a preview before anything is deleted",
+    "Clean the existing history site by site, with a preview before anything is deleted",
+    "Recently closed tabs and site icons erased too, cookies and downloads on request",
     "No account and no tracking: your list stays on your device"
   ],
   "category": "privacy",
@@ -27,7 +28,10 @@
     "storage",
     "tabs",
     "alarms",
-    "notifications"
+    "notifications",
+    "sessions",
+    "browsingData (optional)",
+    "downloads (optional)"
   ],
   "features": [
     {
@@ -36,7 +40,7 @@
     },
     {
       "title": "Ready-made presets",
-      "description": "35 presets in six groups cover the usual situations: intimate life, health, personal matters, money, leisure and everyday browsing."
+      "description": "55 presets are organized into 13 categories, with common choices such as intimate life, searches, and messaging near the top."
     },
     {
       "title": "Your own rules",
@@ -44,7 +48,11 @@
     },
     {
       "title": "Presets you can edit",
-      "description": "Copy a preset into your own rules, then change, pause or delete each line."
+      "description": "Search a preset by name, site or word, or copy it into your own rules to change, pause or delete each line."
+    },
+    {
+      "title": "Ten languages",
+      "description": "The interface speaks English, French, Spanish, Portuguese, German, Italian, Russian, Japanese, Korean, and Simplified Chinese. Presets look for words in the languages you choose."
     },
     {
       "title": "Exceptions",
@@ -56,7 +64,23 @@
     },
     {
       "title": "Clean the existing history",
-      "description": "Apply your configuration to the last hour, day, week, month or the whole history. You see the matching pages before deleting them."
+      "description": "Apply your configuration to the last hour, day, week, month or the whole history. Pages are grouped by site with the reason for each, and you pick what to delete."
+    },
+    {
+      "title": "The other traces",
+      "description": "A filtered page also leaves the recently closed tabs, along with the icon of its site. On request, the cookies and data of filtered sites and their entries in the list of downloads are erased too."
+    },
+    {
+      "title": "What an extension cannot reach",
+      "description": "One page lists the traces kept by your system and your accounts, with a ready-to-copy command for macOS, Windows or Linux."
+    },
+    {
+      "title": "Long lists made easy",
+      "description": "Paste several rules at once, see the pages a rule would match while you type it, pause or delete everything in one click, and undo."
+    },
+    {
+      "title": "Export and import",
+      "description": "Move your presets and rules to another browser with one file."
     },
     {
       "title": "Clean when the browser starts",
@@ -64,7 +88,7 @@
     },
     {
       "title": "One click for the current site",
-      "description": "The toolbar popup stops or resumes recording the site you are on, and pauses the whole filter."
+      "description": "The toolbar popup says why the current page is kept or removed, stops or resumes recording its site, deletes its past visits, and pauses the whole filter."
     },
     {
       "title": "Update notifications",
@@ -75,12 +99,14 @@
     "summary": "History Filter reads your browsing history for one purpose: finding the pages you asked to remove. Nothing it reads leaves your browser.",
     "points": [
       "Your history, your rules and your presets are never sent to us or to anyone else.",
+      "What the extension reads is used only to filter your history and its traces. This use complies with the Chrome Web Store User Data Policy, including its Limited Use requirements.",
       "Your configuration is stored on this device only, and is never copied to your browser account.",
       "No account, no analytics, no identifier: we cannot know who uses the extension, or how.",
       "It does not run inside the pages you visit and cannot read what they contain, only their address and title.",
       "The only outbound request is an anonymous version check against a public file, at most once a day. You can switch it off, and the extension is then fully offline.",
       "Deleting is final: a removed page cannot be recovered, which is why a cleanup shows its result first.",
-      "Only the browsing history is filtered. Cookies, cache, downloads, recently closed tabs, and what your Google account or your network keeps are not affected."
+      "Some traces are out of reach for any extension: the files you downloaded, what your Google account or your network keeps, and some system logs. The extension lists them, with what you can do.",
+      "Erasing cookies and downloads needs two extra permissions. They are asked only if you turn on the matching switch, and given back when you turn it off."
     ],
     "sourceNote": "The source code is private by choice. The published builds are minified but never obfuscated, so anyone can inspect what they do and check that the only network address is the version check."
   },
@@ -92,10 +118,11 @@
       "problem": "Un navigateur retient chaque page et la ressort au pire moment : une adresse suggérée pendant un partage d'écran, un cadeau repéré sur l'ordinateur familial, une recherche médicale devant un collègue. La navigation privée n'aide que si l'on pense à l'ouvrir, et vider tout l'historique efface aussi les pages que l'on voulait garder. History Filter ne retire que ce que vous avez choisi, à chaque fois, sans que vous ayez à y penser.",
       "highlights": [
         "Les pages concernées sont retirées dès que le navigateur les enregistre",
-        "35 presets prêts à l'emploi : contenu adulte, cadeaux, santé, banque, etc.",
+        "55 presets prêts à l'emploi : contenu adulte, cadeaux, santé, banque, etc.",
         "Des règles par site, adresse, mot, titre de page ou expression régulière",
         "Des exceptions toujours prioritaires, et un mode qui ne laisse aucune trace",
-        "Nettoyage de l'historique existant, avec aperçu avant toute suppression",
+        "Nettoyage de l'historique existant site par site, avec aperçu avant toute suppression",
+        "Onglets récemment fermés et icônes effacés aussi, cookies et téléchargements sur demande",
         "Sans compte ni traçage : votre liste reste sur votre appareil"
       ],
       "features": [
@@ -105,7 +132,7 @@
         },
         {
           "title": "Presets prêts à l'emploi",
-          "description": "35 presets en six groupes couvrent les situations courantes : vie intime, santé, vie personnelle, argent, loisirs et navigation courante."
+          "description": "55 presets sont répartis en 13 catégories. La vie intime, les recherches et la messagerie figurent parmi les premiers choix."
         },
         {
           "title": "Vos propres règles",
@@ -113,7 +140,11 @@
         },
         {
           "title": "Des presets modifiables",
-          "description": "Copiez un preset dans vos règles, puis modifiez, suspendez ou supprimez chaque ligne."
+          "description": "Cherchez un preset par nom, par site ou par mot, ou copiez-le dans vos règles pour modifier, suspendre ou supprimer chaque ligne."
+        },
+        {
+          "title": "Dix langues",
+          "description": "L'interface parle anglais, français, espagnol, portugais, allemand, italien, russe, japonais, coréen et chinois simplifié. Les presets cherchent les mots dans les langues que vous choisissez."
         },
         {
           "title": "Exceptions",
@@ -125,7 +156,23 @@
         },
         {
           "title": "Nettoyer l'historique existant",
-          "description": "Appliquez votre configuration à la dernière heure, au dernier jour, à la semaine, au mois ou à tout l'historique. Vous voyez les pages concernées avant de les supprimer."
+          "description": "Appliquez votre configuration à la dernière heure, au dernier jour, à la semaine, au mois ou à tout l'historique. Les pages sont groupées par site, chacune avec sa raison, et vous choisissez ce qui part."
+        },
+        {
+          "title": "Les autres traces",
+          "description": "Une page écartée quitte aussi les onglets récemment fermés, avec l'icône de son site. Sur demande, les cookies et les données des sites écartés, ainsi que leurs lignes dans la liste des téléchargements, sont effacés aussi."
+        },
+        {
+          "title": "Ce qu'une extension ne peut pas atteindre",
+          "description": "Une page liste les traces gardées par votre système et vos comptes, avec une commande prête à copier pour macOS, Windows ou Linux."
+        },
+        {
+          "title": "De longues listes sans effort",
+          "description": "Collez plusieurs règles à la fois, voyez les pages concernées pendant la saisie, suspendez ou supprimez tout en un clic, et annulez."
+        },
+        {
+          "title": "Exporter et importer",
+          "description": "Emportez vos presets et vos règles dans un autre navigateur avec un seul fichier."
         },
         {
           "title": "Nettoyer au démarrage du navigateur",
@@ -133,7 +180,7 @@
         },
         {
           "title": "Un clic pour le site en cours",
-          "description": "La popup arrête ou reprend l'enregistrement du site affiché, et met tout le filtre en pause."
+          "description": "La popup dit pourquoi la page affichée est gardée ou écartée, arrête ou reprend l'enregistrement de son site, efface ses visites passées et met tout le filtre en pause."
         },
         {
           "title": "Notifications de mise à jour",
@@ -144,12 +191,14 @@
         "summary": "History Filter lit votre historique dans un seul but : trouver les pages que vous avez demandé de retirer. Rien de ce qu'il lit ne quitte votre navigateur.",
         "points": [
           "Votre historique, vos règles et vos presets ne sont jamais envoyés, ni à nous ni à personne.",
+          "Ce que l'extension lit sert uniquement à filtrer votre historique et ses traces. Cet usage respecte les règles du Chrome Web Store sur les données des utilisateurs, y compris l'exigence d'usage limité (« Limited Use »).",
           "Votre configuration est stockée uniquement sur cet appareil, et n'est jamais copiée vers votre compte de navigateur.",
           "Aucun compte, aucune analytique, aucun identifiant : nous ne pouvons pas savoir qui utilise l'extension, ni comment.",
           "Elle ne s'exécute pas dans les pages que vous visitez et ne peut pas lire leur contenu, seulement leur adresse et leur titre.",
           "La seule requête vers l'extérieur est une vérification anonyme du numéro de version dans un fichier public, au plus une fois par jour. Vous pouvez la désactiver : l'extension est alors entièrement hors ligne.",
           "Une suppression est définitive : une page retirée ne peut pas être récupérée, c'est pourquoi un nettoyage montre d'abord son résultat.",
-          "Seul l'historique de navigation est filtré. Les cookies, le cache, les téléchargements, les onglets récemment fermés et ce que conserve votre compte Google ou votre réseau ne sont pas concernés."
+          "Certaines traces restent hors de portée de toute extension : les fichiers téléchargés, ce que conserve votre compte Google ou votre réseau, et quelques journaux du système. L'extension les liste, avec ce que vous pouvez faire.",
+          "Effacer les cookies et les téléchargements demande deux permissions de plus. Elles ne sont demandées que si vous activez l'interrupteur concerné, et rendues quand vous le désactivez."
         ],
         "sourceNote": "Le code source est privé par choix. Les versions publiées sont minifiées mais jamais obfusquées : chacun peut examiner ce qu'elles font et vérifier que la seule adresse réseau est celle de la vérification de version."
       }
@@ -160,10 +209,11 @@
       "problem": "Um navegador memoriza cada página e volta a mostrá-la no pior momento: um endereço sugerido durante a partilha de ecrã, um presente descoberto no computador da família, uma pesquisa médica à frente de um colega. A navegação privada só ajuda quando se lembra de a abrir, e limpar todo o histórico apaga também as páginas que queria guardar. O History Filter retira apenas o que escolheu, sempre, sem que tenha de pensar nisso.",
       "highlights": [
         "As páginas correspondentes são retiradas assim que o navegador as regista",
-        "35 predefinições prontas: conteúdo adulto, presentes, saúde, banca, etc.",
+        "55 predefinições prontas: conteúdo adulto, presentes, saúde, banca, etc.",
         "Regras por site, endereço, palavra, título da página ou expressão regular",
         "Exceções que prevalecem sempre, e um modo que não deixa qualquer vestígio",
-        "Limpeza do histórico existente, com pré-visualização antes de eliminar",
+        "Limpeza do histórico existente site a site, com pré-visualização antes de eliminar",
+        "Separadores fechados e ícones também apagados, cookies e transferências a pedido",
         "Sem conta nem rastreamento: a sua lista fica no seu dispositivo"
       ],
       "features": [
@@ -173,7 +223,7 @@
         },
         {
           "title": "Predefinições prontas a usar",
-          "description": "35 predefinições em seis grupos cobrem as situações habituais: vida íntima, saúde, assuntos pessoais, dinheiro, lazer e navegação do dia a dia."
+          "description": "As 55 predefinições estão organizadas em 13 categorias. Vida íntima, pesquisas e mensagens aparecem entre as primeiras opções."
         },
         {
           "title": "As suas próprias regras",
@@ -181,7 +231,11 @@
         },
         {
           "title": "Predefinições editáveis",
-          "description": "Copie uma predefinição para as suas regras e depois altere, suspenda ou elimine cada linha."
+          "description": "Procure uma predefinição por nome, site ou palavra, ou copie-a para as suas regras para alterar, suspender ou eliminar cada linha."
+        },
+        {
+          "title": "Dez idiomas",
+          "description": "A interface fala inglês, francês, espanhol, português, alemão, italiano, russo, japonês, coreano e chinês simplificado. As predefinições procuram palavras nos idiomas que escolher."
         },
         {
           "title": "Exceções",
@@ -193,7 +247,23 @@
         },
         {
           "title": "Limpar o histórico existente",
-          "description": "Aplique a sua configuração à última hora, dia, semana, mês ou a todo o histórico. Vê as páginas correspondentes antes de as eliminar."
+          "description": "Aplique a sua configuração à última hora, dia, semana, mês ou a todo o histórico. As páginas são agrupadas por site, cada uma com o seu motivo, e escolhe o que eliminar."
+        },
+        {
+          "title": "Os outros vestígios",
+          "description": "Uma página retirada sai também dos separadores fechados recentemente, com o ícone do site. A pedido, os cookies e os dados dos sites filtrados, e as suas entradas na lista de transferências, são também apagados."
+        },
+        {
+          "title": "O que uma extensão não pode alcançar",
+          "description": "Uma página lista os vestígios guardados pelo sistema e pelas suas contas, com um comando pronto a copiar para macOS, Windows ou Linux."
+        },
+        {
+          "title": "Listas longas sem esforço",
+          "description": "Cole várias regras de uma vez, veja as páginas abrangidas enquanto escreve, suspenda ou elimine tudo num clique, e anule."
+        },
+        {
+          "title": "Exportar e importar",
+          "description": "Leve as suas predefinições e regras para outro navegador com um único ficheiro."
         },
         {
           "title": "Limpar ao iniciar o navegador",
@@ -201,7 +271,7 @@
         },
         {
           "title": "Um clique para o site atual",
-          "description": "O painel da barra de ferramentas para ou retoma o registo do site em que está, e coloca todo o filtro em pausa."
+          "description": "O painel da barra de ferramentas diz porque a página atual é guardada ou retirada, para ou retoma o registo do site, elimina as visitas passadas e coloca todo o filtro em pausa."
         },
         {
           "title": "Notificações de atualização",
@@ -212,17 +282,19 @@
         "summary": "O History Filter lê o seu histórico com um único objetivo: encontrar as páginas que pediu para retirar. Nada do que lê sai do seu navegador.",
         "points": [
           "O seu histórico, as suas regras e as suas predefinições nunca são enviados, nem para nós nem para ninguém.",
+          "O que a extensão lê serve apenas para filtrar o seu histórico e os respetivos vestígios. Esta utilização cumpre a política de dados dos utilizadores da Chrome Web Store, incluindo os requisitos de utilização limitada (« Limited Use »).",
           "A sua configuração é guardada apenas neste dispositivo, e nunca é copiada para a sua conta do navegador.",
           "Sem conta, sem análises, sem identificador: não podemos saber quem usa a extensão, nem como.",
           "Não é executada dentro das páginas que visita e não pode ler o conteúdo delas, apenas o endereço e o título.",
           "O único pedido para o exterior é uma verificação anónima do número de versão num ficheiro público, no máximo uma vez por dia. Pode desativá-la, e a extensão fica totalmente offline.",
           "Eliminar é definitivo: uma página retirada não pode ser recuperada, e por isso uma limpeza mostra primeiro o resultado.",
-          "Só o histórico de navegação é filtrado. Os cookies, a cache, as transferências, os separadores fechados recentemente e o que a sua conta Google ou a sua rede guardam não são afetados."
+          "Alguns vestígios estão fora do alcance de qualquer extensão: os ficheiros transferidos, o que a sua conta Google ou a sua rede guardam, e alguns registos do sistema. A extensão lista-os, com o que pode fazer.",
+          "Apagar cookies e transferências exige duas permissões adicionais. Só são pedidas se ativar o interruptor correspondente, e devolvidas quando o desativa."
         ],
         "sourceNote": "O código-fonte é privado por opção. As versões publicadas são minificadas mas nunca ofuscadas: qualquer pessoa pode examinar o que fazem e confirmar que o único endereço de rede é o da verificação de versão."
       }
     }
   },
   "homepage": "https://extensions.josedacosta.net/en/extension/history-filter",
-  "latestVersion": null
+  "latestVersion": "0.1.0"
 }
