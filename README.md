@@ -45,7 +45,7 @@ Descriptions · screenshots · features · per-browser install guides
 Each extension is presented on the showcase site, and its builds are published as **GitHub Releases** below. Click an extension to read what it does, then grab the build for your browser.
 
 <!-- BEGIN:index -->
-<!-- Managed by scripts/build-index.mjs (Sync index workflow). Do not edit by hand. -->
+<!-- Managed by scripts/build-index.mjs. Do not edit by hand. -->
 
 | Extension | Status | Latest | Browsers |
 | :-- | :-- | :-- | :-- |

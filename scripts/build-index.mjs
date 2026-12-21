@@ -3,8 +3,8 @@
 // `latestVersion` field of every extensions/<slug>/extension.json from the
 // published GitHub Releases of this repository.
 //
-// Run by .github/workflows/sync-index.yml. No npm dependencies: Node built-ins
-// plus the `gh` CLI, which is preinstalled on GitHub-hosted runners.
+// Run locally after publishing a release. No npm dependencies: Node built-ins
+// plus the `gh` CLI.
 
 import {execFileSync} from 'node:child_process';
 import {readFileSync, readdirSync, statSync, writeFileSync} from 'node:fs';
@@ -58,17 +58,12 @@ const slugs = readdirSync(EXT_DIR).filter(
 );
 
 // 2. Releases, reduced to the most recent one per slug.
-let releases = [];
-try {
-    const raw = execFileSync(
-        'gh',
-        ['release', 'list', '--repo', REPO, '--limit', '300', '--json', 'tagName,publishedAt,isDraft'],
-        {encoding: 'utf8'},
-    );
-    releases = JSON.parse(raw);
-} catch (err) {
-    console.warn(`Could not list releases, continuing with none: ${err.message}`);
-}
+const raw = execFileSync(
+    'gh',
+    ['release', 'list', '--repo', REPO, '--limit', '300', '--json', 'tagName,publishedAt,isDraft'],
+    {encoding: 'utf8'},
+);
+const releases = JSON.parse(raw);
 
 const latestBySlug = new Map();
 for (const rel of releases) {
@@ -121,7 +116,7 @@ const end = readme.indexOf(END);
 if (start === -1 || end === -1) {
     throw new Error(`Markers ${BEGIN} / ${END} not found in ${README}`);
 }
-const block = `${BEGIN}\n<!-- Managed by scripts/build-index.mjs (Sync index workflow). Do not edit by hand. -->\n\n${table}\n\n`;
+const block = `${BEGIN}\n<!-- Managed by scripts/build-index.mjs. Do not edit by hand. -->\n\n${table}\n\n`;
 writeFileSync(README, readme.slice(0, start) + block + readme.slice(end));
 
 console.log(`Index rebuilt: ${slugs.length} extension(s), ${latestBySlug.size} with a release.`);
