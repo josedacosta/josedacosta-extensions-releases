@@ -8,7 +8,7 @@
     "Matching pages are removed as soon as the browser records them",
     "55 ready-made presets, from adult content to gifts, health and banking",
     "Rules by site, address, word, page title or regular expression",
-    "Exceptions that always win, and a mode that leaves no trace at all",
+    "Exceptions that always win, a temporary history pause, and linked-visit filtering",
     "Clean the existing history site by site, with a preview before anything is deleted",
     "Recently closed tabs and site icons erased too, cookies and downloads on request",
     "No account and no tracking: your list stays on your device"
@@ -27,6 +27,7 @@
     "history",
     "storage",
     "tabs",
+    "webNavigation",
     "alarms",
     "notifications",
     "sessions",
@@ -59,8 +60,12 @@
       "description": "An \"Always record\" rule wins over every preset and every other rule."
     },
     {
-      "title": "Leave no trace at all",
-      "description": "One switch removes every page you visit, except your exceptions."
+      "title": "Pause history recording",
+      "description": "Temporarily remove every page you visit for 15 minutes, 1 hour, 4 hours, 24 hours or until you switch it off. Your exceptions still apply."
+    },
+    {
+      "title": "Filter outgoing links",
+      "description": "When you follow a link from a fully filtered site in the same tab, the first visit to the destination is removed too. You can turn this option off."
     },
     {
       "title": "Clean the existing history",
@@ -88,7 +93,7 @@
     },
     {
       "title": "One click for the current site",
-      "description": "The toolbar popup says why the current page is kept or removed, stops or resumes recording its site, deletes its past visits, and pauses the whole filter."
+      "description": "The toolbar popup explains the current page, offers page and site actions, and puts the history pause and outgoing-link options within reach."
     },
     {
       "title": "Update notifications",
@@ -143,7 +148,7 @@
         "Les pages concernées sont retirées dès que le navigateur les enregistre",
         "55 presets prêts à l'emploi : contenu adulte, cadeaux, santé, banque, etc.",
         "Des règles par site, adresse, mot, titre de page ou expression régulière",
-        "Des exceptions toujours prioritaires, et un mode qui ne laisse aucune trace",
+        "Des exceptions prioritaires, une suspension temporaire de l'historique et le filtrage des liens sortants",
         "Nettoyage de l'historique existant site par site, avec aperçu avant toute suppression",
         "Onglets récemment fermés et icônes effacés aussi, cookies et téléchargements sur demande",
         "Sans compte ni traçage : votre liste reste sur votre appareil"
@@ -174,8 +179,12 @@
           "description": "Une règle « Toujours enregistrer » l'emporte sur tous les presets et toutes les autres règles."
         },
         {
-          "title": "Ne laisser aucune trace",
-          "description": "Un seul interrupteur retire chaque page visitée, sauf vos exceptions."
+          "title": "Suspendre l'enregistrement de l'historique",
+          "description": "Retirez temporairement toutes les pages visitées pendant 15 minutes, 1 heure, 4 heures, 24 heures ou jusqu'à désactivation. Vos exceptions restent prioritaires."
+        },
+        {
+          "title": "Filtrer les liens sortants",
+          "description": "Si vous suivez un lien depuis un site entièrement filtré dans le même onglet, la première visite de la destination est aussi retirée. Cette option peut être désactivée."
         },
         {
           "title": "Nettoyer l'historique existant",
@@ -203,7 +212,7 @@
         },
         {
           "title": "Un clic pour le site en cours",
-          "description": "La popup dit pourquoi la page affichée est gardée ou écartée, arrête ou reprend l'enregistrement de son site, efface ses visites passées et met tout le filtre en pause."
+          "description": "La popup explique la décision pour la page affichée, propose des actions pour la page et le site, et donne accès à la suspension de l'historique et au filtrage des liens sortants."
         },
         {
           "title": "Notifications de mise à jour",
@@ -256,7 +265,7 @@
         "As páginas correspondentes são retiradas assim que o navegador as regista",
         "55 predefinições prontas: conteúdo adulto, presentes, saúde, banca, etc.",
         "Regras por site, endereço, palavra, título da página ou expressão regular",
-        "Exceções que prevalecem sempre, e um modo que não deixa qualquer vestígio",
+        "Exceções prioritárias, suspensão temporária do histórico e filtragem de ligações de saída",
         "Limpeza do histórico existente site a site, com pré-visualização antes de eliminar",
         "Separadores fechados e ícones também apagados, cookies e transferências a pedido",
         "Sem conta nem rastreamento: a sua lista fica no seu dispositivo"
@@ -287,8 +296,12 @@
           "description": "Uma regra « Registar sempre » prevalece sobre todas as predefinições e todas as outras regras."
         },
         {
-          "title": "Não deixar qualquer vestígio",
-          "description": "Um único interruptor retira todas as páginas visitadas, exceto as suas exceções."
+          "title": "Suspender o registo do histórico",
+          "description": "Retire temporariamente todas as páginas visitadas durante 15 minutos, 1 hora, 4 horas, 24 horas ou até desligar a opção. As suas exceções continuam a prevalecer."
+        },
+        {
+          "title": "Filtrar ligações de saída",
+          "description": "Se seguir uma ligação de um site totalmente filtrado no mesmo separador, a primeira visita ao destino também é retirada. Pode desligar esta opção."
         },
         {
           "title": "Limpar o histórico existente",
@@ -316,7 +329,7 @@
         },
         {
           "title": "Um clique para o site atual",
-          "description": "O painel da barra de ferramentas diz porque a página atual é guardada ou retirada, para ou retoma o registo do site, elimina as visitas passadas e coloca todo o filtro em pausa."
+          "description": "O painel explica a decisão para a página atual, oferece ações para a página e o site e permite suspender o histórico e filtrar ligações de saída."
         },
         {
           "title": "Notificações de atualização",
@@ -363,5 +376,5 @@
     }
   },
   "homepage": "https://extensions.josedacosta.net/en/extension/history-filter",
-  "latestVersion": "0.1.2"
+  "latestVersion": "0.1.4"
 }

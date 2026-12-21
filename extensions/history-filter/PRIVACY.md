@@ -2,14 +2,16 @@
 
 History Filter processes selected browser data on your device so you can keep chosen pages and related traces out of your browser history. The developer does not receive your browsing data.
 
-| Data                                   | Why it is read                                                     | Where it goes                                                                              |
-| -------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
-| Address and title of visited pages     | To find the pages you asked to remove                              | Nowhere: checked in memory, never stored by the extension                                  |
-| Your presets, rules and settings       | To apply them                                                      | Stored on this device (`storage.local`), never synced                                      |
-| Number of removed pages                | To show it in the popup                                            | Stored on this device, until you reset it                                                  |
-| Addresses of closed tabs and downloads | To remove the ones you filter                                      | Nowhere: checked in memory                                                                 |
-| Filtered sites open in a tab           | To erase their cookies once the tab is closed, if you asked for it | A private file on this device, cleared after cleanup or when site-data cleanup is disabled |
-| The file you export                    | To move your presets and rules                                     | Where you save it. It names what you filter, so keep it safe                               |
+| Data                                   | Why it is read                                                     | Where it goes                                                                                |
+| -------------------------------------- | ------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- |
+| Address and title of visited pages     | To find the pages you asked to remove                              | Nowhere: checked in memory, never stored by the extension                                    |
+| Related Google search address          | To erase an exact site-name search after opening a filtered site   | Held only in worker memory until the next navigation or tab closure                          |
+| Previous page and link destination     | To identify the first linked visit from a filtered site            | Held only in worker memory until the next navigation or tab closure                          |
+| Your presets, rules and settings       | To apply them                                                      | Stored on this device (`storage.local`), never synced                                        |
+| Number of address removal operations   | To show the total in the popup and each tab's count on the icon    | The total stays until reset; tab counts clear when their tabs close; no address list is kept |
+| Addresses of closed tabs and downloads | To remove the ones you filter                                      | Nowhere: checked in memory                                                                   |
+| Filtered sites open in a tab           | To erase their cookies once the tab is closed, if you asked for it | A private file on this device, cleared after cleanup or when site-data cleanup is disabled   |
+| The file you export                    | To move your presets and rules                                     | Where you save it. It names what you filter, so keep it safe                                 |
 
 ## Permissions
 
@@ -17,6 +19,7 @@ History Filter processes selected browser data on your device so you can keep ch
 | ------------------------- | ------------------------------------------------------------------------------------------------------------ |
 | `history`                 | Receive visits, search past entries, delete matching ones                                                    |
 | `tabs`                    | Read the address and title of a tab, because a title is known only after the visit                           |
+| `webNavigation`           | Distinguish a clicked link from an address typed after a filtered site, without reading page contents        |
 | `storage`                 | Keep your configuration on the device                                                                        |
 | `alarms`, `notifications` | Daily update check and its message                                                                           |
 | `sessions`                | Remove filtered pages from the recently closed tabs                                                          |
